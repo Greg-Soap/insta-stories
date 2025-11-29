@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+
+  <!-- Primary Meta Tags -->
+  <title>Stories - Practice Demo</title>
+  <meta name="title" content="Stories - Practice Demo" />
+  <meta name="description"
+    content="A practice demo project showcasing a social stories feature. Frontend-only implementation with image upload, fullscreen viewing, and auto-advance functionality." />
+  <meta name="keywords" content="practice demo, frontend demo, react demo, stories feature, instagram stories clone" />
+  <meta name="author" content="Practice Demo Project" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="language" content="en_US" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stories - Practice Demo" />
+  <meta property="og:description"
+    content="A practice demo project showcasing a social stories feature. Frontend-only implementation with image upload, fullscreen viewing, and auto-advance functionality." />
+  <meta property="og:image" content="/vite.svg" />
+  <meta property="og:site_name" content="Stories - Practice Demo" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Stories - Practice Demo" />
+  <meta property="twitter:description"
+    content="A practice demo project showcasing a social stories feature. Frontend-only implementation with image upload, fullscreen viewing, and auto-advance functionality." />
+  <meta property="twitter:image" content="/vite.svg" />
+
+  <!-- Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Preconnect to important domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script>
+    // Force light mode - remove any dark class and prevent dark mode
+    document.documentElement.classList.remove('dark');
+    document.documentElement.style.colorScheme = 'light';
+    // Prevent dark mode from being applied
+    const observer = new MutationObserver(() => {
+      if (document.documentElement.classList.contains('dark')) {
+        document.documentElement.classList.remove('dark');
+      }
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  </script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
